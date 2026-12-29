@@ -1,0 +1,37 @@
+<svg viewBox="0 0 440 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A Greek temple above the Aegean Sea">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a6d0d2"/><stop offset=".68" stop-color="#f9e5ba"/></linearGradient>
+ <linearGradient id="sea" x2=".1" y2="1"><stop stop-color="#8fbdbe"/><stop offset="1" stop-color="#3f8289"/></linearGradient>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".66" numOctaves="3" stitchTiles="stitch"/></filter>
+ <g id="tree"><path d="M-1 2V-7Q-11-11-4-46L0-65Q10-14 3-8L1-7 1 2Z" fill="#1c5352"/><path d="M0-63Q-7-24-4-12Z" fill="#648672"/></g>
+ <g id="pillar"><path fill="#996646" d="M-1 0H9L8 4H7L8 40H0L1 4H0Z"/><path fill="#fff0c8" d="M-1 0H6L5 4H4L5 40H0L1 4H0Z"/><path stroke="#d9ae75" stroke-width=".8" d="M2 5 1.6 39M4 5V39M0 3H8"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h440v220H0z"/>
+<circle cx="99" cy="80" r="36" fill="#ffda8c"/><circle cx="99" cy="80" r="32" fill="#ffeab1"/>
+<path fill="#fff6d8" opacity=".62" d="M4 39h61l-19-2-10-4-13 4ZM88 62h111l-37-3-10-3-10 2-11-1-7 3ZM300 27h107l-48-3-20-3-8 3ZM0 82h93L0 78Z"/>
+<path fill="#b4b9a0" d="M0 105 20 91 49 105 82 115 127 110 162 91 171 92 194 79 235 109 277 105V152H0Z"/>
+<path fill="#76a1a1" d="M0 97 25 105 33 103 57 112 90 123 107 124 153 118 202 100 224 98 250 109 276 123V153H0Z"/>
+<path fill="url(#sea)" d="M0 136h440v84H0Z"/>
+<path fill="#4c8185" d="M0 111 31 118 55 133 86 140H0ZM126 138l40-7 17-6 36-6 21-13 51 33Z"/>
+<path stroke="#faf0cd" stroke-linecap="round" opacity=".78" d="M0 143h36m5 3h26m36-5h30m11 0h26m-74 6h13m-33 4h33m15-4h24m-93 10h32m-94 7h32m-5-9h10m13 19h29m17-13h28m25-4h27m-63 15h34m-98 19h56m-103-9h36m31 23h41m-9-26h13m11 13h36m-11 11h35"/>
+<path fill="#fff5d9" d="M67 174 83 147 83 174ZM86 174V155L95 174Z"/><path fill="#233f45" d="M63 176h36l-6 3H68Z"/>
+<g fill="none" stroke="#234d52" stroke-width="1.6" stroke-linecap="round"><path d="M173 43q6-2 10 3 3-7 10-8M204 32q4 0 7 3 2-4 7-5M189 57q4-1 7 3 2-5 6-5"/></g>
+<path fill="#7a876d" d="M440 70 406 104 307 105 279 121 218 128 174 150 148 154H440Z"/>
+<g transform="translate(245 52)">
+<path fill="#825741" d="M0 14 53-3 107 14V56H0Z"/>
+<path fill="#b37d50" d="M24 16H88V55H24Z"/>
+<path fill="#754e3c" d="M35 28H46V56H35ZM65 28H76V56H65Z"/>
+<g transform="translate(2 16)"><use href="#pillar"/><use href="#pillar" x="14"/><use href="#pillar" x="28"/><use href="#pillar" x="42"/><use href="#pillar" x="56"/><use href="#pillar" x="70"/><use href="#pillar" x="84"/><use href="#pillar" x="98"/></g>
+<path fill="#ffedbe" d="M-5 10 53-7 112 10V12H-5ZM-3 13H110V17H-3ZM-4 56H112V59H-4ZM-8 60H116V63H-8Z"/>
+<path fill="#d19760" d="M8 9 53-4 99 9Z"/><path fill="#be7746" d="M-7 10 53-9 115 10 53-6Z"/>
+</g>
+<use href="#tree" x="375" y="117"/><use href="#tree" transform="translate(394 115) scale(1.3)"/><use href="#tree" transform="translate(229 132) scale(.8)"/><use href="#tree" transform="translate(216 133) scale(.57)"/>
+<path fill="#d1a368" d="M126 220 157 171 208 148 221 130 273 118 324 116 340 123 421 99 440 122V220Z"/>
+<path fill="#efd499" d="M122 220 164 169 211 149 227 129 284 117 298 120 241 134 228 163 179 179 153 215ZM256 173 279 142 325 134 274 153Z"/>
+<path fill="#526d56" d="M146 182 163 156 200 142 197 136 248 117 285 119 240 131 213 150 186 156 191 161ZM205 220 249 176 285 170 327 135 364 130 440 94V220Z"/>
+<path fill="#264e46" d="M98 220Q108 206 127 206Q124 199 147 201Q150 185 168 194Q190 180 204 194L251 178 300 182 347 149 390 148 440 126V220Z"/>
+<use href="#tree" transform="translate(341 196) scale(1.15)"/><use href="#tree" transform="translate(358 205) scale(1.25)"/><use href="#tree" transform="translate(419 200) scale(1.84)"/>
+<path fill="#153e3f" d="M180 220 233 200 284 205 324 187 368 181 395 167 441 151V220ZM0 220V180Q9 173 19 188Q43 182 58 209Q75 207 82 220Z"/>
+<path fill="#557559" d="M0 184Q10 170 26 194L10 188 6 194ZM307 177Q320 160 340 180L319 173Z"/>
+<path filter="url(#paper)" opacity=".16" d="M0 0h440v220H0Z"/>
+</svg>
